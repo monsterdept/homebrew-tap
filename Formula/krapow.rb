@@ -5,23 +5,23 @@
 class Krapow < Formula
   desc "Run GitHub Actions self-hosted runners as Incus or Tart VMs"
   homepage "https://github.com/monsterdept/krapow"
-  version "0.5.1"
+  version "0.6.0"
   license "Apache-2.0"
 
   depends_on "cirruslabs/cli/tart" if OS.mac?
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/monsterdept/krapow/releases/download/v0.5.1/krapow_0.5.1_darwin_amd64.tar.gz"
-      sha256 "3fe4132965087909ccf7bb0a1d5e2ec87d8542771df6ffcb180498d00ad86302"
+      url "https://github.com/monsterdept/krapow/releases/download/v0.6.0/krapow_0.6.0_darwin_amd64.tar.gz"
+      sha256 "885cfc61f7baafceebf1cf0d19fa010380c44aee2e9d00d5db3c0b935f09b860"
 
       define_method(:install) do
         bin.install "krapow"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/monsterdept/krapow/releases/download/v0.5.1/krapow_0.5.1_darwin_arm64.tar.gz"
-      sha256 "ebf7b3666beacc6ae3f914db025fc381475ee4889c7542dfa5e3d79801d65bca"
+      url "https://github.com/monsterdept/krapow/releases/download/v0.6.0/krapow_0.6.0_darwin_arm64.tar.gz"
+      sha256 "3988d7ceb0667932989cbb5e9c5ee48ca6a43a7812210bbeb883292297ac17bd"
 
       define_method(:install) do
         bin.install "krapow"
@@ -31,15 +31,15 @@ class Krapow < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/monsterdept/krapow/releases/download/v0.5.1/krapow_0.5.1_linux_amd64.tar.gz"
-      sha256 "7d7f98a0c83858bda698c11f5f62ce55052fbc701043eaac66d1088f4a4cfdc4"
+      url "https://github.com/monsterdept/krapow/releases/download/v0.6.0/krapow_0.6.0_linux_amd64.tar.gz"
+      sha256 "732afbc890f578ef54ee5235d6394752dec74d5ec93f6de614c77c835fa48da6"
       define_method(:install) do
         bin.install "krapow"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/monsterdept/krapow/releases/download/v0.5.1/krapow_0.5.1_linux_arm64.tar.gz"
-      sha256 "01af74785e822308a0473cab8a7ff84a165fcbd4d962e4d2aa47c3b98292d6d7"
+      url "https://github.com/monsterdept/krapow/releases/download/v0.6.0/krapow_0.6.0_linux_arm64.tar.gz"
+      sha256 "48418ab6e9c37446bb704e7ba12eb2f51b7455ab0bcd05c4a0e9be548a3b951f"
       define_method(:install) do
         bin.install "krapow"
       end
