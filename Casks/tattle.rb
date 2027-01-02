@@ -6,7 +6,7 @@ cask "tattle" do
   url "https://dl.dept.monster/tattle/Tattle_#{version}_aarch64.dmg"
   name "Tattle"
   desc "Cast a question across the field of LLMs and map how it sees a topic"
-  homepage "https://tattle.monster"
+  homepage "https://monsterdept.com/tattle"
 
   # arm64 only — CI builds a single aarch64-apple-darwin bundle.
   depends_on arch: :arm64

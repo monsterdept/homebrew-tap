@@ -6,7 +6,7 @@ cask "sanity" do
   url "https://github.com/monsterdept/sanity/releases/download/v#{version}/Sanity_#{version}_aarch64.dmg"
   name "Sanity"
   desc "See where the thinking in your codebase actually is"
-  homepage "https://sanity.monster"
+  homepage "https://monsterdept.com/sanity"
 
   # arm64 only — CI builds a single aarch64-apple-darwin bundle.
   depends_on arch: :arm64
